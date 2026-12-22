@@ -1,7 +1,7 @@
+DAMA (Data Management Association) International DMBOK (Data Management Body of Knowledge) - международный свод знаний и фреймворк по управлению корпоративными данными
+
 Данные - это «валюта», «животворящая кровь» и даже «новая нефть» информационной экономики
 Обладание информацией и знаниями — ключ к преимуществу над конкурентами
-DAMA (Data Management Association) International
-DMBOK (Data Management Body of Knowledge) - международный свод знаний и фреймворк по управлению корпоративными данными
 В отрыве от контекста данные становятся бессмысленными
 
 
